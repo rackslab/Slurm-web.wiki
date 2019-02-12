@@ -1,6 +1,6 @@
 # Installation on Debian
 
-To install slurm-web 2.0.0+ on Debian 8.0+, you may add the following repository to your `sources.list`:
+To install slurm-web 2.0.0+ on Debian 8.0+, you may add the following repository to your `/etc/apt/sources.list`:
 
 `deb http://scibian.org/repo/ scibian8 main`
 
