@@ -1,13 +1,19 @@
 # Installation on Debian
 
-To install slurm-web 2.0.0 on Debian 8.0+, download the following deps:
+To install slurm-web 2.0.0+ on Debian 8.0+, you may add the following repository to your `sources.list`:
 
-https://people.debian.org/~ana/slurmweb/
+`deb http://scibian.org/repo/ scibian8 main`
 
-Then, for Jessie 8.0 release, download the following packages from Stretch release:
-
-* https://packages.debian.org/stretch/all/libjs-requirejs/download
-* https://packages.debian.org/stretch/all/libjs-requirejs-text/download
+Among other things, it contains the following dependencies:
+* libjs-bootstrap-tagsinput
+* libjs-bootstrap-typeahead
+* libjs-three
+* node-opentypejs
+* libjs-requirejs
+* libjs-requirejs-text
 
 Finally install `pyslurm` and `slurm-web`.
 
+Same procedure is valid for Debian9 by using the following repository:
+
+`deb http://scibian.org/repo/ scibian9 main`
